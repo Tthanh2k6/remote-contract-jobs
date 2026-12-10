@@ -4,9 +4,13 @@
 
 [![Remote Contract Jobs MCP on mcprush](https://mcprush.com/badge/remote-contract-jobs-mcp/score.svg)](https://mcprush.com/to/remote-contract-jobs-mcp?ref=badge)
 
-A Python command-line tool and optional MCP server that collects remote part-time, contract and freelance developer posts from nine public APIs and RSS feeds. It drops posts restricted to a country or time zone you are not in, and posts that require video calls, a webcam, in-person meetings or ID document uploads. I wrote it for my own search from Vietnam (UTC+7), where those blockers rule out most listings.
+Searches nine public job feeds for remote contract developer work and drops posts that require video calls, ID uploads or the wrong location.
 
-It sends only GET requests to public feeds, filters and scores posts on your machine, and links back to the originals. It does not apply to jobs or contact employers. Python 3.10+, MIT.
+It is a Python command-line tool with an optional MCP server. It collects remote part-time, contract and freelance developer posts from nine public APIs and RSS feeds, and drops posts restricted to a country or time zone you are not in, or that require video calls, a webcam, in-person meetings or ID document uploads. I wrote it for my own search from Vietnam (UTC+7), where those blockers rule out most listings.
+
+It sends only GET requests to public feeds, filters and scores posts on your machine, and links back to the originals. It does not apply to jobs or contact employers.
+
+Requires Python 3.10+. MIT license.
 
 ```sh
 pipx install remote-contract-jobs     # or: uvx remote-contract-jobs search --help
